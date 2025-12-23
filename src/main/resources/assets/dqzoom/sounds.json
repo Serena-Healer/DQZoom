@@ -1,0 +1,10 @@
+{
+  "spell": {
+    "subtitle": "spell",
+    "sounds": [{"name": "dqzoom:spell","stream": true}]
+  },
+  "zoom": {
+    "subtitle": "zoom",
+    "sounds": [{"name": "dqzoom:zoom","stream": true}]
+  }
+}
