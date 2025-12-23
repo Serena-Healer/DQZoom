@@ -6,6 +6,9 @@ import net.minecraft.entity.item.EntityItem;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.inventory.IInventory;
 import net.minecraft.item.ItemStack;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.util.math.Vec3d;
+import net.minecraft.world.World;
 
 import java.util.List;
 import java.util.Random;
@@ -97,6 +100,16 @@ public class Utilities {
 
     public static int getRandomInteger(int amount){
         return (amount / 1000) + (new Random().nextDouble() * 1000 < (amount % 1000) ? 1 : 0);
+    }
+
+    public static boolean isGround(World worldIn, Vec3d vec){
+        for(int i=0; i<4; i++){
+            BlockPos pos = new BlockPos(vec.x + 0.3 * ((i % 2) * 2 - 1), vec.y, vec.z + 0.3 * ((int)(i / 2) * 2 - 1));
+            if(worldIn.getBlockState(pos).getBlock().canCollideCheck(worldIn.getBlockState(pos), false)){
+                return true;
+            }
+        }
+        return false;
     }
 
 }

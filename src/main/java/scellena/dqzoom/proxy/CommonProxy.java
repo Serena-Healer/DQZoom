@@ -32,6 +32,8 @@ import scellena.dqzoom.data.player.CapabilityStorage;
 import scellena.dqzoom.data.player.PlayerDataHandler;
 import scellena.dqzoom.entities.EntityHandler;
 import scellena.dqzoom.events.handler.CapabilityEventHandler;
+import scellena.dqzoom.events.handler.CommandEventHandler;
+import scellena.dqzoom.events.handler.DamageEventHandler;
 import scellena.dqzoom.items.ItemHandler;
 import scellena.dqzoom.network.PacketHandler;
 import scellena.dqzoom.potions.PotionsHandler;
@@ -44,6 +46,8 @@ public abstract class CommonProxy {
 
     public void construct(FMLConstructionEvent event){
         MinecraftForge.EVENT_BUS.register(new CapabilityEventHandler());
+        MinecraftForge.EVENT_BUS.register(new CommandEventHandler());
+        MinecraftForge.EVENT_BUS.register(new DamageEventHandler());
     }
 
     public void preinit(FMLPreInitializationEvent event) {
