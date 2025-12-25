@@ -10,7 +10,7 @@ import net.minecraftforge.client.model.ModelLoader;
 import net.minecraftforge.fluids.FluidRegistry;
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
-import scellena.dqzoom.Confiance5th;
+import scellena.dqzoom.DQZoom;
 import scellena.dqzoom.blocks.BlockHandler;
 
 import java.util.ArrayList;
@@ -36,14 +36,14 @@ public class FluidsHandler {
             ModelLoader.setCustomMeshDefinition(Item.getItemFromBlock(BlockHandler.FLUIDS.get(f)), new ItemMeshDefinition() {
                 @Override
                 public ModelResourceLocation getModelLocation(ItemStack stack) {
-                    return new ModelResourceLocation(Confiance5th.MOD_ID + ":" + f.getName(), "fluid");
+                    return new ModelResourceLocation(DQZoom.MOD_ID + ":" + f.getName(), "fluid");
                 }
             });
 
             ModelLoader.setCustomStateMapper(BlockHandler.FLUIDS.get(f), new StateMapperBase() {
                 @Override
                 public ModelResourceLocation getModelResourceLocation(IBlockState state) {
-                    return new ModelResourceLocation(Confiance5th.MOD_ID + ":" + f.getName(), "fluid");
+                    return new ModelResourceLocation(DQZoom.MOD_ID + ":" + f.getName(), "fluid");
                 }
             });
         });

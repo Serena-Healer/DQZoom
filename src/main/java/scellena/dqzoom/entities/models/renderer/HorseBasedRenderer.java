@@ -4,7 +4,7 @@ import net.minecraft.client.renderer.entity.RenderLiving;
 import net.minecraft.client.renderer.entity.RenderManager;
 import net.minecraft.entity.EntityLiving;
 import net.minecraft.util.ResourceLocation;
-import scellena.dqzoom.Confiance5th;
+import scellena.dqzoom.DQZoom;
 import scellena.dqzoom.entities.models.models.HorseModel;
 
 import javax.annotation.Nullable;
@@ -22,6 +22,6 @@ public class HorseBasedRenderer extends RenderLiving<EntityLiving> {
     @Nullable
     @Override
     protected ResourceLocation getEntityTexture(EntityLiving entity) {
-        return new ResourceLocation(Confiance5th.MOD_ID + ":textures/entity/"+filename+".png");
+        return new ResourceLocation(DQZoom.MOD_ID + ":textures/entity/"+filename+".png");
     }
 }

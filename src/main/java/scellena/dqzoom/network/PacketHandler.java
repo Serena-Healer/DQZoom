@@ -3,12 +3,12 @@ package scellena.dqzoom.network;
 import net.minecraftforge.fml.common.network.NetworkRegistry;
 import net.minecraftforge.fml.common.network.simpleimpl.SimpleNetworkWrapper;
 import net.minecraftforge.fml.relauncher.Side;
-import scellena.dqzoom.Confiance5th;
+import scellena.dqzoom.DQZoom;
 import scellena.dqzoom.network.CPackets.*;
 
 public class PacketHandler {
 
-    public static SimpleNetworkWrapper INSTANCE = NetworkRegistry.INSTANCE.newSimpleChannel(Confiance5th.MOD_ID);
+    public static SimpleNetworkWrapper INSTANCE = NetworkRegistry.INSTANCE.newSimpleChannel(DQZoom.MOD_ID);
     static int id = 0;
 
     public static void initPackets() {

@@ -3,7 +3,7 @@ package scellena.dqzoom.items;
 import net.minecraft.creativetab.CreativeTabs;
 import net.minecraft.init.Items;
 import net.minecraft.item.ItemStack;
-import scellena.dqzoom.Confiance5th;
+import scellena.dqzoom.DQZoom;
 
 public abstract class ModCreativeTab extends CreativeTabs {
 
@@ -45,6 +45,6 @@ public abstract class ModCreativeTab extends CreativeTabs {
     };
 
     public ModCreativeTab(String name) {
-        super(Confiance5th.MOD_ID + ".tabs." + name);
+        super(DQZoom.MOD_ID + ".tabs." + name);
     }
 }

@@ -4,7 +4,7 @@ import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityLivingBase;
 import net.minecraft.potion.Potion;
 import net.minecraft.util.ResourceLocation;
-import scellena.dqzoom.Confiance5th;
+import scellena.dqzoom.DQZoom;
 
 import javax.annotation.Nullable;
 
@@ -13,7 +13,7 @@ public class PotionBase extends Potion {
     protected PotionBase(String name, int color) {
         super(false,color);
         setPotionName(name);
-        setRegistryName(new ResourceLocation(Confiance5th.MOD_ID,name));
+        setRegistryName(new ResourceLocation(DQZoom.MOD_ID,name));
         PotionsHandler.potionList.add(this);
         this.setBeneficial();
     }

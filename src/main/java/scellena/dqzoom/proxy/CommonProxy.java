@@ -4,7 +4,6 @@ import net.minecraft.block.Block;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemBlock;
 import net.minecraft.item.ItemStack;
-import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.SoundEvent;
 import net.minecraft.world.World;
 import net.minecraftforge.common.MinecraftForge;
@@ -17,8 +16,7 @@ import net.minecraftforge.fml.common.network.NetworkRegistry;
 import net.minecraftforge.fml.common.registry.GameRegistry;
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
-import net.minecraftforge.registries.RegistryBuilder;
-import scellena.dqzoom.Confiance5th;
+import scellena.dqzoom.DQZoom;
 import scellena.dqzoom.blocks.BlockHandler;
 import scellena.dqzoom.blocks.IBlockWithBlockItem;
 import scellena.dqzoom.blocks.IBlockWithTileEntity;
@@ -82,21 +80,21 @@ public abstract class CommonProxy {
         CapabilityManager.INSTANCE.register(PlayerDataHandler.class, new CapabilityStorage(), PlayerDataHandler.class);
         CapabilityManager.INSTANCE.register(EntityDataHandler.class, new EntityCapabilityStorage(), EntityDataHandler.class);
 
-        System.out.println(Confiance5th.MOD_NAME + " : PreInit took: " + (System.nanoTime() - startTime) + "ms.");
+        System.out.println(DQZoom.MOD_NAME + " : PreInit took: " + (System.nanoTime() - startTime) + "ms.");
     }
 
     public void init(FMLInitializationEvent event) {
         long startTime = System.nanoTime();
 
         System.out.println("Registering GUI");
-        NetworkRegistry.INSTANCE.registerGuiHandler(Confiance5th.INSTANCE, new GuiHandler());
+        NetworkRegistry.INSTANCE.registerGuiHandler(DQZoom.INSTANCE, new GuiHandler());
         System.out.println("Registered GUI");
         OreDict.init();
         System.out.println("Ore Dictionary inited");
         PotionsHandler.init();
         System.out.println("Potions inited");
 
-        System.out.println(Confiance5th.MOD_NAME + " : Init took: " + (System.nanoTime() - startTime) + "ms.");
+        System.out.println(DQZoom.MOD_NAME + " : Init took: " + (System.nanoTime() - startTime) + "ms.");
     }
 
     public void postinit(FMLPostInitializationEvent event) {

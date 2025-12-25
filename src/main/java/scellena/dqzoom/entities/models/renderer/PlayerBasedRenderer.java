@@ -5,10 +5,9 @@ import net.minecraft.client.renderer.entity.RenderManager;
 import net.minecraft.client.renderer.entity.layers.LayerArrow;
 import net.minecraft.client.renderer.entity.layers.LayerBipedArmor;
 import net.minecraft.client.renderer.entity.layers.LayerElytra;
-import net.minecraft.client.renderer.entity.layers.LayerHeldItem;
 import net.minecraft.entity.EntityLiving;
 import net.minecraft.util.ResourceLocation;
-import scellena.dqzoom.Confiance5th;
+import scellena.dqzoom.DQZoom;
 import scellena.dqzoom.entities.models.models.ModelPlayerCopy;
 import scellena.dqzoom.entities.models.renderer.components.LayerHeldItemCopy;
 
@@ -36,7 +35,7 @@ public class PlayerBasedRenderer extends RenderLiving<EntityLiving> {
     @Nullable
     @Override
     protected ResourceLocation getEntityTexture(EntityLiving entity) {
-        return new ResourceLocation(Confiance5th.MOD_ID + ":textures/entity/"+filename+".png");
+        return new ResourceLocation(DQZoom.MOD_ID + ":textures/entity/"+filename+".png");
     }
 
 }

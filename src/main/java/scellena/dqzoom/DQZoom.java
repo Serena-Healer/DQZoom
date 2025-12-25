@@ -1,21 +1,16 @@
 package scellena.dqzoom;
 
-import net.minecraft.block.Block;
-import net.minecraft.item.Item;
-import net.minecraftforge.event.RegistryEvent;
 import net.minecraftforge.fml.common.SidedProxy;
 import net.minecraftforge.fml.common.event.*;
-import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.fml.common.registry.GameRegistry;
 import scellena.dqzoom.proxy.CommonProxy;
 
 @Mod(
-        modid = Confiance5th.MOD_ID,
-        name = Confiance5th.MOD_NAME,
-        version = Confiance5th.VERSION
+        modid = DQZoom.MOD_ID,
+        name = DQZoom.MOD_NAME,
+        version = DQZoom.VERSION
 )
-public class Confiance5th {
+public class DQZoom {
 
     public static final String MOD_ID = "dqzoom";
     public static final String MOD_NAME = "DQZoom";
@@ -25,7 +20,7 @@ public class Confiance5th {
      * This is the instance of your mod as created by Forge. It will never be null.
      */
     @Mod.Instance(MOD_ID)
-    public static Confiance5th INSTANCE;
+    public static DQZoom INSTANCE;
 
 
     @SidedProxy(clientSide = "scellena.dqzoom.proxy.ClientProxy",serverSide = "scellena.dqzoom.proxy.ServerProxy")

@@ -3,22 +3,17 @@ package scellena.dqzoom.events.handler;
 import com.google.common.base.Predicates;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.player.EntityPlayer;
-import net.minecraft.init.SoundEvents;
 import net.minecraft.util.ResourceLocation;
 import net.minecraftforge.event.AttachCapabilitiesEvent;
 import net.minecraftforge.event.entity.player.PlayerEvent;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import net.minecraftforge.fml.common.gameevent.TickEvent;
-import scellena.dqzoom.Confiance5th;
+import scellena.dqzoom.DQZoom;
 import scellena.dqzoom.data.entity.EntityCapabilityProvider;
 import scellena.dqzoom.data.entity.EntityDataHandler;
 import scellena.dqzoom.data.player.PlayerCapabilityProvider;
 import scellena.dqzoom.data.player.PlayerDataHandler;
 import scellena.dqzoom.data.world.WorldDataHandler;
-import scellena.dqzoom.entities.ICustomEntity;
-
-import java.util.ArrayList;
-import java.util.List;
 
 public class CapabilityEventHandler {
 
@@ -27,9 +22,9 @@ public class CapabilityEventHandler {
         Entity entity = event.getObject();
         if(entity != null){
             if(entity instanceof EntityPlayer) {
-                event.addCapability(new ResourceLocation(Confiance5th.MOD_ID, "LightSpiritRPG_player"), new PlayerCapabilityProvider());
+                event.addCapability(new ResourceLocation(DQZoom.MOD_ID, "LightSpiritRPG_player"), new PlayerCapabilityProvider());
             }
-            event.addCapability(new ResourceLocation(Confiance5th.MOD_ID, "LightSpiritRPG_entity"), new EntityCapabilityProvider());
+            event.addCapability(new ResourceLocation(DQZoom.MOD_ID, "LightSpiritRPG_entity"), new EntityCapabilityProvider());
         }
     }
 

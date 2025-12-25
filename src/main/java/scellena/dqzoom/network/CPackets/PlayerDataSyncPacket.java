@@ -12,7 +12,7 @@ import net.minecraft.world.World;
 import net.minecraftforge.fml.common.network.simpleimpl.IMessage;
 import net.minecraftforge.fml.common.network.simpleimpl.IMessageHandler;
 import net.minecraftforge.fml.common.network.simpleimpl.MessageContext;
-import scellena.dqzoom.Confiance5th;
+import scellena.dqzoom.DQZoom;
 import scellena.dqzoom.data.player.PlayerCapabilityProvider;
 import scellena.dqzoom.data.player.PlayerDataHandler;
 
@@ -57,7 +57,7 @@ public class PlayerDataSyncPacket implements IMessage {
             Minecraft.getMinecraft().addScheduledTask(new Runnable() {
                 @Override
                 public void run() {
-                    World world = Confiance5th.proxy.getWorld();
+                    World world = DQZoom.proxy.getWorld();
                     if (world == null || !world.isRemote)
                         return;
                     Entity entity = world.getEntityByID(message.entityId);
